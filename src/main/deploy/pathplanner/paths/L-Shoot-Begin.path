@@ -1,0 +1,70 @@
+{
+  "version": "2025.0",
+  "waypoints": [
+    {
+      "anchor": {
+        "x": 4.0409759036144575,
+        "y": 7.291457831325301
+      },
+      "prevControl": null,
+      "nextControl": {
+        "x": 3.793075443824558,
+        "y": 7.235088623484763
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 2.434602409638554,
+        "y": 6.7778554216867475
+      },
+      "prevControl": {
+        "x": 2.9606536043133844,
+        "y": 7.425279658564756
+      },
+      "nextControl": {
+        "x": 2.0063472664134725,
+        "y": 6.250791207978486
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 2.434602409638554,
+        "y": 5.652301204819277
+      },
+      "prevControl": {
+        "x": 2.3543501025749674,
+        "y": 5.934741626662317
+      },
+      "nextControl": null,
+      "isLocked": false,
+      "linkedName": "Shoot-Climb"
+    }
+  ],
+  "rotationTargets": [],
+  "constraintZones": [],
+  "pointTowardsZones": [],
+  "eventMarkers": [],
+  "globalConstraints": {
+    "maxVelocity": 3.0,
+    "maxAcceleration": 3.0,
+    "maxAngularVelocity": 540.0,
+    "maxAngularAcceleration": 700.0,
+    "nominalVoltage": 12.0,
+    "unlimited": false
+  },
+  "goalEndState": {
+    "velocity": 0,
+    "rotation": 180.0
+  },
+  "reversed": false,
+  "folder": null,
+  "idealStartingState": {
+    "velocity": 0,
+    "rotation": 180.0
+  },
+  "useDefaultConstraints": true
+}
