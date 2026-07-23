@@ -22,13 +22,13 @@ import edu.wpi.first.wpilibj.DriverStation.Alliance;
 import edu.wpi.first.wpilibj.smartdashboard.SendableChooser;
 import edu.wpi.first.wpilibj.smartdashboard.SmartDashboard;
 import edu.wpi.first.wpilibj2.command.button.CommandXboxController;
-import frc.robot.generated.TunerConstants;
+//import frc.robot.generated.TunerConstants;
 import edu.wpi.first.wpilibj2.command.*;
 import frc.robot.subsystems.*;
 
 public class RobotContainer {
-    private double MaxSpeed = TunerConstants.kSpeedAt12Volts.in(MetersPerSecond); // kSpeedAt12Volts desired top speed
-    private double MaxAngularRate = RotationsPerSecond.of(1).in(RadiansPerSecond); // 1/2 of a rotation per second
+    // private double MaxSpeed = TunerConstants.kSpeedAt12Volts.in(MetersPerSecond); // kSpeedAt12Volts desired top speed
+    // private double MaxAngularRate = RotationsPerSecond.of(1).in(RadiansPerSecond); // 1/2 of a rotation per second
 
     /* Setting up bindings for necessary control of the swerve drive platform */
     private final SwerveRequest.FieldCentric drive = new SwerveRequest.FieldCentric()
@@ -39,13 +39,13 @@ public class RobotContainer {
     private final SwerveRequest.RobotCentric forwardStraight = new SwerveRequest.RobotCentric()
             .withDriveRequestType(DriveRequestType.OpenLoopVoltage);
 
-    public final Telemetry logger = new Telemetry(MaxSpeed);
+    //public final Telemetry logger = new Telemetry(MaxSpeed);
 
     public final CommandXboxController joystick = new CommandXboxController(0); // Driver controller
     public final CommandXboxController operatorController = new CommandXboxController(1); // Operator controller
 
-    public final CommandSwerveDrivetrain drivetrain = TunerConstants.createDrivetrain();
-    public final Vision vision;
+    // public final CommandSwerveDrivetrain drivetrain = TunerConstants.createDrivetrain();
+    // public final Vision vision;
 
     public Pose2d pose;
     public char alliance;
@@ -73,12 +73,12 @@ public class RobotContainer {
         else alliance = 'B';
 
         // Create vision subsystem after drivetrain
-        vision = new Vision(drivetrain);
+        //vision = new Vision(drivetrain);
 
         currentState =  RobotState.IDLE;
 
-        pose = drivetrain.getState().Pose;
-        cSpeeds = drivetrain.getState().Speeds;
+        //pose = drivetrain.getState().Pose;
+        //cSpeeds = drivetrain.getState().Speeds;
         
         autoChooser = AutoBuilder.buildAutoChooser();
         SmartDashboard.putData("Auto Mode", autoChooser);
@@ -102,9 +102,7 @@ public class RobotContainer {
         configureBindings();
     }
 
-    public Command getResetSequence() {
-
-}
+    
 //  public Command getPivotAndTurnCommand() {
 //    return Commands.sequence(
 //         // Race: Pivot and Turn until switch is hit
